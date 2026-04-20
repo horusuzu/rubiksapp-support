@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ルービックタイマー — サポート</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0e1a; color: #e0e8f0; min-height: 100vh; }
+    header { background: linear-gradient(135deg, #0a0e1a 0%, #121828 50%, #0d1622 100%); padding: 48px 20px; text-align: center; border-bottom: 1px solid rgba(250,200,50,0.2); }
+    header .emoji { font-size: 3rem; margin-bottom: 12px; }
+    header h1 { font-size: 1.8rem; color: #fac832; margin-bottom: 6px; font-weight: 700; }
+    header .subtitle { color: #7a8aa0; font-size: 0.9rem; letter-spacing: 1px; }
+    main { max-width: 680px; margin: 0 auto; padding: 40px 20px; }
+    section { background: rgba(16,22,34,0.8); border: 1px solid rgba(250,200,50,0.12); border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    h2 { color: #fac832; font-size: 1rem; margin-bottom: 18px; border-bottom: 1px solid rgba(250,200,50,0.15); padding-bottom: 10px; }
+    p, li { color: #b0c0d4; line-height: 1.8; font-size: 0.93rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 10px; }
+    a { color: #fac832; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .qa + .qa { margin-top: 20px; }
+    .qa strong { display: block; color: #e0e8f0; margin-bottom: 6px; font-size: 0.95rem; }
+    .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+    .feature-item { background: rgba(250,200,50,0.04); border: 1px solid rgba(250,200,50,0.1); border-radius: 10px; padding: 12px 14px; font-size: 0.88rem; color: #7a8aa0; }
+    .feature-item strong { display: block; color: #e0e8f0; font-size: 0.9rem; margin-bottom: 2px; }
+    .contact-btn { display: inline-block; background: linear-gradient(135deg, #e0a020, #fac832); color: #0a0e1a; padding: 13px 36px; border-radius: 10px; font-size: 0.95rem; margin-top: 18px; font-weight: 700; }
+    .note { font-size: 0.82rem; color: #3a4a5a; margin-top: 10px; }
+    .color-row { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    .color-chip { padding: 4px 14px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; }
+    @media (max-width: 500px) { .feature-grid { grid-template-columns: 1fr; } }
+    footer { text-align: center; padding: 28px 20px; color: #2a3a4a; font-size: 0.8rem; border-top: 1px solid rgba(42,58,74,0.5); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="emoji">🧊</div>
+    <h1>ルービックタイマー</h1>
+    <p class="subtitle">WCA準拠スピードキューブ計測アプリ</p>
+  </header>
+  <main>
+
+    <section>
+      <h2>アプリについて</h2>
+      <p>ルービックタイマーは、スピードキューブ競技者のためのWCA準拠タイマーアプリです。精度の高いタイマー計測、2Dキューブ表示、スクランブル生成などの機能を備えています。</p>
+      <div class="feature-grid" style="margin-top: 16px;">
+        <div class="feature-item"><strong>⏱ WCA準拠タイマー</strong>インスペクション付き高精度計測</div>
+        <div class="feature-item"><strong>🎲 スクランブル生成</strong>3x3, 2x2など各サイズ対応</div>
+        <div class="feature-item"><strong>📊 2Dキューブ表示</strong>スクランブル状態をビジュアル確認</div>
+        <div class="feature-item"><strong>🔊 効果音</strong>Tone.jsによる高品質サウンド</div>
+        <div class="feature-item"><strong>📈 記録管理</strong>ソルブ履歴とベストタイム追跡</div>
+        <div class="feature-item"><strong>🎯 練習モード</strong>CFOP、Roux等の練習をサポート</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>よくある質問</h2>
+
+      <div class="qa">
+        <strong>Q. タイマーの開始方法は？</strong>
+        <p>画面をタップして保持（インスペクション）した後、指を離すとタイマーが開始します。WCA公式規則に準じた操作方法です。</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. 音が鳴りません</strong>
+        <p>端末のマナーモードや音量をご確認ください。また、初回は画面をタップしてから音を有効にしてください（ブラウザの自動再生制限のため）。</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. タイマーの精度はどのくらいですか？</strong>
+        <p>本アプリはミリ秒単位で計測します。ただしモバイル端末の特性上、極めて高精度な競技用途には専用デバイスの使用をお勧めします。</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. スクランブルのアルゴリズムは？</strong>
+        <p>WCA公式スクランブルに準じたランダムシーケンスを生成します。3x3は20手ランダムムーブです。</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. 記録データを保存できますか？</strong>
+        <p>ソルブ履歴は端末内に自動保存されます。アプリを削除するとデータも削除されますのでご注意ください。</p>
+      </div>
+
+      <div class="qa">
+        <strong>Q. WCAとはなんですか？</strong>
+        <p>World Cube Association（世界キューブ協会）の略称です。スピードキューブ競技の国際的な統括団体で、公式ルール・スクランブル方式を定めています。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>プライバシーポリシー</h2>
+      <p>本アプリはソルブ記録を端末内にのみ保存します。外部サーバーへの送信は行いません。広告表示のため Google AdMob を使用しています。</p>
+      <ul style="margin-top: 12px;">
+        <li>ソルブ記録：端末内に保存（外部送信なし）</li>
+        <li>個人情報：収集なし</li>
+        <li>広告：Google AdMob による広告表示あり</li>
+      </ul>
+      <p style="margin-top: 12px;"><a href="https://burningtribe.tokyo/rubiktimer/privacy">プライバシーポリシー全文</a></p>
+    </section>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <p>ご不明な点・ご要望・不具合のご報告は、以下のメールアドレスまでお気軽にご連絡ください。</p>
+      <a class="contact-btn" href="mailto:burningtribe.apps@gmail.com">メールで問い合わせる</a>
+      <p class="note">通常 2〜3 営業日以内にご返信いたします。</p>
+    </section>
+
+  </main>
+  <footer>
+    &copy; 2025 バーニングトライブ — Bundle ID: tokyo.burningtribe.rubiktimer
+  </footer>
+</body>
+</html>
